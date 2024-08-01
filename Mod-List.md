@@ -122,19 +122,19 @@ Mods:
   Thaumaturgical Knowledge - 0.1.5.1
   Thaumcraft - 4.2.3.5
   Thaumcraft NEI Plugin - 1.6A
-  Thaumcraft4Tweaks-1.4.7
+  Thaumcraft4Tweaks - 1.4.7
   Thaumic Concilium - 1.0.6
-  Thaumic-Dyes-.1.7.10.1.10.6-0
-  ThaumicExpanse-1.7.10-1.1.1
-  Thaumic-Exploration-.1.7.10.1.1.71-0
-  ThaumicHorizons-1.5.2
-  thaumicinsurgence-0.0.2.6
-  ThaumicTinkerer-.1.7.10.2.5-553-K-0
-  TheErebus-0.4.7
-  TiCTooltips 1.2.4
-  Tinkers Construct 1.8.5
-  TooManyKeys v29
-  Travellers Gear 1.16.6
+  Thaumic-Dyes - 1.10.6-0
+  ThaumicExpanse - 1.1.1
+  Thaumic-Exploration - 1.1.71-0
+  ThaumicHorizons - 1.5.2
+  thaumicinsurgence - 0.0.2.6
+  ThaumicTinkerer - 2.5-553-K-0
+  TheErebus - 0.4.7
+  TiCTooltips - 1.2.4
+  Tinkers Construct - 1.8.5
+  TooManyKeys - v29
+  Travellers Gear - 1.16.6
   TreeClimbing-1.7.10-V33a
   TwilightForest-2.4.3
   Unimixins-all - 0.1.17
