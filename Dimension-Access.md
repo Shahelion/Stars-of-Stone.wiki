@@ -7,7 +7,9 @@ The Aether portal can only be activated in the Twilight Forest. This also means 
 
 ## The Twilight Forest
 
-The portal activation item has been changed to an Emerald.
+Build a 2x2 hole of dirt or grass and fill it with water. surround the pool with plants or grass, then toss in the activation item.
+
+In this pack, the portal activation item has been changed to an Emerald.
 
 ## The Erebus
 
