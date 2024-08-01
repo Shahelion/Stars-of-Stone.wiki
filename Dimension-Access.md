@@ -3,7 +3,7 @@ There are a number of dimensions in this modpack. Some of them are accessed slig
 
 ## Sky
 
-Build a portal frame out of Glowstone blocks, and place a water bucket inside to activate it. Follows same size rules as Nether Portals. The portal can only be activated in the Twilight Forest.
+Build a portal frame out of Glowstone blocks, and place a water bucket inside to activate it. Follows same size rules as Nether Portals. The portal can only be activated in the Forest.
 
 ## Forest
 
