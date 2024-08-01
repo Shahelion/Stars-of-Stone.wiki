@@ -15,3 +15,10 @@ In this pack, the portal activation item has been changed to an Emerald.
 
 Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square or rectangle). Fill it with any leaf blocks, then place a Staff of Gaia on a Gaian Keystone nearby to activate it.
 
+## Orbit
+
+With a Gravity Controller in your hotbar (and set to inversion mode) simply get above y=300.
+
+## The Caverns
+
+Head down towards bedrock, you'll figure it out.
