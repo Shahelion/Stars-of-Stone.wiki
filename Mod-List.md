@@ -3,9 +3,13 @@ Mod list as of v9.1.0
 Mods:
   
   AbyssalCraft - 1.9.1.5-SHOGGOTH
+
   Additional Buildcraft Objects - BC7.1release4.0.13
+
   Aether Departure 1.05
+
   Ars Magica 2.5 - LTS-1.6.9-LE
+
   Angelica - 1.0.0-alpha51
   AnimationAPI 1.2.4
   AntiIdConflict - 1.3.5
