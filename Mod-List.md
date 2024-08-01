@@ -87,10 +87,10 @@ Mods:
   ModTweaker - 2 0.9.5
   Modular Powersuits - 0.11.1.117
   Mouse Tweaks - 2.4.4
-  MowziesMobs - 1.2.99
+  Mowzie's Mobs - 1.2.99
   Mystcraft - 0.12.3.04
   MysteriumLib - 1.5.6
-  NaturesCompass - 1.2.0
+  Nature's Compass - 1.2.0
   NEI Addons - 1.12.15.41
   NEI Integration - 1.1.0
   Nether Portal Fix - 1.1.0
@@ -111,37 +111,37 @@ Mods:
   Resource Loader - 1.3
   RotaryCraft - V33a
   Schematica - 1.7.6.131-universal
-  SecurityCraft - 1.8.15
+  Security Craft - 1.8.15
   Sonar Core - 1.1.0
   Sound Filters - 0.8
-  soundreloader - 1.1
-  squidless - 0.6.1
+  Sound Reloader - 1.1
+  Squidless - 0.6.1
   Starminer
-  StorageDrawers - 1.10.9
-  Tainted-Magic - 8.1.1
+  Storage Drawers - 1.10.9
+  Tainted Magic - 8.1.1
   Thaumaturgical Knowledge - 0.1.5.1
   Thaumcraft - 4.2.3.5
   Thaumcraft NEI Plugin - 1.6A
-  Thaumcraft4Tweaks - 1.4.7
+  Thaumcraft 4 Tweaks - 1.4.7
   Thaumic Concilium - 1.0.6
-  Thaumic-Dyes - 1.10.6-0
-  ThaumicExpanse - 1.1.1
-  Thaumic-Exploration - 1.1.71-0
-  ThaumicHorizons - 1.5.2
-  thaumicinsurgence - 0.0.2.6
-  ThaumicTinkerer - 2.5-553-K-0
-  TheErebus - 0.4.7
-  TiCTooltips - 1.2.4
-  Tinkers Construct - 1.8.5
+  Thaumic Dyes - 1.10.6-0
+  Thaumic Expanse - 1.1.1
+  Thaumic Exploration - 1.1.71-0
+  Thaumic Horizons - 1.5.2
+  Thaumic Insurgence - 0.0.2.6
+  Thaumic Tinkerer - 2.5-553-K-0
+  The Erebus - 0.4.7
+  TiC Tooltips - 1.2.4
+  Tinker's Construct - 1.8.5
   TooManyKeys - v29
-  Travellers Gear - 1.16.6
-  TreeClimbing-1.7.10-V33a
-  TwilightForest-2.4.3
-  Unimixins-all - 0.1.17
-  Waystones-mc1.7.10-1.0.12
-  Witchery 0.24.1
-  Witchery Patch 1.0.0
-  witchesdreams-v0.4
-  Xaeros_Minimap_21.10.41_Forge_1.7.10
-  XaerosWorldMap_1.14.1.31_Forge_1.7.10
-  Zelda Sword Skills-2.5.1
+  Traveller's Gear - 1.16.6
+  TreeClimbing - V33a
+  Twilight Forest - 2.4.3
+  Unimixins - 0.1.17
+  Waystones - 1.0.12
+  Witchery - 0.24.1
+  Witchery Patch - 1.0.0
+  Witches Dreams - v0.4
+  Xaero's Minimap - 21.10.41
+  Xaero's World Map - 1.14.1.31
+  Zelda Sword Skills - 2.5.1
