@@ -1,4 +1,4 @@
-Mod list as of v9.1.0
+_**Mod list as of v9.1.0**_
 
 Mods:
   
@@ -65,63 +65,63 @@ Mods:
   Hardcore Ender Expansion - v1.8.6
   Healing Sleep - 0.0-1
   HEXCraft - 0.13.2
-  Icarus 1.0.6-hotfix
-  iChun Util 4.2.2
-  Iguana Tinker Tweaks 2.1.5
-  Inventory Centerer 0.1.3
-  Inventory Scanning 1.0.11
-  Inventory Tweaks 1.59-DEV-156
-  IvToolkit-1.2.1
-  LevelUp- 0.10
-  llibrary-1.5.1-1.7.10
-  logisticspipes-0.10.0.79
-  LookingGlass-1.7.10-0.2.0.01
-  Lunatrius Core 1.1.2.21-universal
-  Mantle 0.3.2
-  MatterOverdrive-1.7.10-0.4.4
-  MCA-1.7.10-5.2.2-universal
-  Mine & Blade - Battlegear 2 - Bullseye - 1.0.8.3
-  MineMenu 1.2.0.B44-universal
-  MineTweaker 3 3.0.10B
-  MobiusCore-1.2.5_1.7.10
-  Mod Tweaker 2 0.9.5
-  ModularPowersuits-1.7.10-0.11.1.117
-  Mouse Tweaks 2.4.4
-  MowziesMobs-1.2.99
-  Mystcraft 0.12.3.04
+  Icarus - 1.0.6-hotfix
+  iChun Util - 4.2.2
+  Iguana Tinker Tweaks - 2.1.5
+  Inventory Centerer - 0.1.3
+  Inventory Scanning - 1.0.11
+  Inventory Tweaks - 1.59-DEV-156
+  IvToolkit - 1.2.1
+  LevelUp - 0.10
+  LLibrary - 1.5.1
+  Logistics Pipes - 0.10.0.79
+  LookingGlass - 0.2.0.01
+  Lunatrius Core - 1.1.2.21-universal
+  Mantle - 0.3.2
+  Matter Overdrive - 0.4.4
+  Minecraft Comes Alive - 5.2.2-universal
+  Mine & Blade: Battlegear 2: Bullseye - 1.0.8.3
+  MineMenu - 1.2.0.B44-universal
+  MineTweaker - 3 3.0.10B
+  MobiusCore - 1.2.5
+  ModTweaker - 2 0.9.5
+  Modular Powersuits - 0.11.1.117
+  Mouse Tweaks - 2.4.4
+  MowziesMobs - 1.2.99
+  Mystcraft - 0.12.3.04
   MysteriumLib - 1.5.6
-  NaturesCompass-1.7.10-1.2.0
-  NEI Addons 1.12.15.41
-  NEI Integration 1.1.0
-  Nether Portal Fix 1.1.0
-  netherlicious-3.0.7
-  NotEnoughIDs-1.4.3.5
-  NotEnoughItems-1.7.10-2.3.15-GTNH
-  Numina-0.4.1.106
-  OpenBlocks-1.7.10-1.6
-  OpenModsLib-1.7.10-0.10.1
-  Practical Logistics 0.2.1
-  Primal Artifice 1.2.9KC
-  qCraft-1.7.10-1.2.2
-  RadixCore-1.7.10-2.1.3-universal
-  Random Things 2.2.4
-  ReactorCraft 1.7.10 V33a
-  RecurrentComplex-0.9.7.1.1
-  Remote IO 2.4.0-universal
-  ResourceLoader-MC1.7.10-1.3
-  RotaryCraft 1.7.10 V33a
-  Schematica 1.7.6.131-universal
-  SecurityCraft.v1.8.15
-  Sonar Core 1.1.0
-  Sound Filters 0.8
-  soundreloader-1.1-1.7.10
-  squidless-1.7.10-0.6.1
+  NaturesCompass - 1.2.0
+  NEI Addons - 1.12.15.41
+  NEI Integration - 1.1.0
+  Nether Portal Fix - 1.1.0
+  Netherlicious - 3.0.7
+  NotEnoughIDs - 1.4.3.5
+  NotEnoughItems - 2.3.15-GTNH
+  Numina - 0.4.1.106
+  OpenBlocks - 1.6
+  OpenModsLib - 0.10.1
+  Practical Logistics - 0.2.1
+  Primal Artifice - 1.2.9KC
+  qCraft - 1.2.2
+  RadixCore - 2.1.3-universal
+  Random Things -  2.2.4
+  ReactorCraft - V33a
+  Recurrent Complex - 0.9.7.1.1
+  Remote IO - 2.4.0-universal
+  Resource Loader - 1.3
+  RotaryCraft - V33a
+  Schematica - 1.7.6.131-universal
+  SecurityCraft - 1.8.15
+  Sonar Core - 1.1.0
+  Sound Filters - 0.8
+  soundreloader - 1.1
+  squidless - 0.6.1
   Starminer
-  StorageDrawers-1.7.10-1.10.9
-  Tainted-Magic-1.7.10-8.1.1
-  Thaumaturgical Knowledge 0.1.5.1
-  Thaumcraft 4.2.3.5
-  Thaumcraft NEI Plugin 1.6A
+  StorageDrawers - 1.10.9
+  Tainted-Magic - 8.1.1
+  Thaumaturgical Knowledge - 0.1.5.1
+  Thaumcraft - 4.2.3.5
+  Thaumcraft NEI Plugin - 1.6A
   Thaumcraft4Tweaks-1.4.7
   Thaumic Concilium - 1.0.6
   Thaumic-Dyes-.1.7.10.1.10.6-0
