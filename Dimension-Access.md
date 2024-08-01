@@ -11,4 +11,5 @@ The portal activation item has been changed to an Emerald.
 
 ## The Erebus
 
-Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square). Fill it with leaf blocks, then place a Staff of Gaia on a Gaian Keystone nearby to activate it.
+Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square or rectangle). Fill it with any leaf blocks, then place a Staff of Gaia on a Gaian Keystone nearby to activate it.
+
