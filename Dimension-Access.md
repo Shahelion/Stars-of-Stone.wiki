@@ -1,0 +1,14 @@
+There are a number of dimensions in this modpack. Some of them are accessed slightly differently than normally.
+
+
+## The Aether:
+
+The Aether portal can only be activated in the Twilight Forest. This also means that falling out of the Aether will drop you back into the Forest.
+
+## The Twilight Forest:
+
+The portal activation item has been changed to an Emerald.
+
+## The Erebus:
+
+Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square). Fill it with leaf blocks, then place a Staff of Gaia on a Gaian Keystone nearby to activate it.
