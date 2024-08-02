@@ -11,7 +11,7 @@ Build a 2x2 hole of dirt or grass and fill it with water. surround the pool with
 
 ## Dark
 
-Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square or rectangle). Fill it with any leaf blocks, then place a Staff of Gaia on a Gaian Keystone nearby to activate it.
+Build a frame of Stone Bricks (either vertical or horizontal, doesn't have to be a square or rectangle). Fill it with any leaf blocks, then place a Staff of Gaea on a Gaean Keystone nearby to activate it.
 
 ## Above
 
