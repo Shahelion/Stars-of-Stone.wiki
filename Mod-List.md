@@ -193,8 +193,6 @@
 
   Practical Logistics - 0.2.1
 
-  Primal Artifice - 1.2.9KC
-
   qCraft - 1.2.2
 
   RadixCore - 2.1.3-universal
@@ -274,6 +272,8 @@
   Witchery Patch - 1.0.0
 
   Witches Dreams - v0.4
+
+  Witching Gadgets 1.3.0-LE
 
   Xaero's Minimap - 21.10.41
 
