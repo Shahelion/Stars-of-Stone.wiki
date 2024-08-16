@@ -1,4 +1,4 @@
-_**A brief description of the various MineTweaker/ModTweaker scripts included in the pack. Some of these probably could be combined...**_
+_**A brief description of the various MineTweaker/ModTweaker scripts included in the pack. **_
 
 ### Alchemy Fix
 
