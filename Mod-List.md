@@ -1,4 +1,4 @@
-**_Mod list as of v9.1.0:_**
+**_Mod list as of v10.0.0:_**
 
 
 
@@ -7,7 +7,7 @@
 
   Additional Buildcraft Objects - BC7.1release4.0.13
 
-  Aether Departure 1.05
+  Aether Departure 1.06
 
   Ars Magica 2.5 - LTS-1.6.9-LE
 
@@ -42,8 +42,6 @@
   Blood Magic 1.3.3-17
 
   Botania r1.8-249
-
-  Botanical Addons r0.1.20-1
 
   BugTorch - 1.2.13
 
@@ -93,6 +91,8 @@
 
   Excore - 1.5.3
 
+  ExpandedBaubles 2.1.4 (jss2a98aj)
+
   ExtraTiC - 1.4.5
 
   Farlands Restored Remastered - 2.0.0-pre1-master.3+986bd286b0
@@ -101,7 +101,9 @@
 
   Forbidden Magic - 0.575
 
-  ForgottenRelics - 1.7.3-[Final]
+  Forgelin (GTNH)
+
+  ForgottenRelics - 1.7.4 (jss2a98aj)
 
   Gadomancy - 1.0.7.3
 
@@ -235,11 +237,13 @@
 
   Thaumcraft 4 Tweaks - 1.4.7
 
+  Thaumcraft Node Tracker
+
+  Thaumcraft 4 Research Tweaks (GTNH)
+
   Thaumic Concilium - 1.0.6
 
   Thaumic Dyes - 1.10.6-0
-
-  Thaumic Expanse - 1.1.1
 
   Thaumic Exploration - 1.1.71-0
 
@@ -261,7 +265,7 @@
 
   TreeClimbing - V33a
 
-  Twilight Forest - 2.4.3
+  Twilight Forest - 2.6.31 (GTNH)
 
   Unimixins - 0.1.17
 
