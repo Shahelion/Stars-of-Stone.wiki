@@ -2,7 +2,7 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 ### Alchemy Fix
 
--Thaumcraft coins and nuggets.
+-Thaumcraft coins and nuggets. Merged into Smelting Shenanigans in v10.0.0.
 
 ### Aspects of Blood Magic
 
@@ -34,7 +34,11 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 ### Oreberry Exorcism
 
--Tinker's Construct oreberries are no longer considered metal nuggets.
+-Tinker's Construct oreberries are no longer considered metal nuggets. Merged into Smelting Shenanigans in v10.0.0.
+
+### Rewritten Research
+
+-Consolidates several Thaumcraft addon researches into the main tabs.
 
 ### Ruma Kemposhaki
 
