@@ -7,13 +7,13 @@
 
   Additional Buildcraft Objects - BC7.1release4.0.13
 
-  Aether Departure 1.06
+  Aether Departure - 1.06
 
   Ars Magica 2.5 - LTS-1.6.9-LE
 
   Angelica - 1.0.0-alpha51
 
-  AnimationAPI 1.2.4
+  AnimationAPI - 1.2.4
 
   AntiIdConflict - 1.3.5
 
@@ -21,13 +21,13 @@
 
   Antique Atlas Overlay - 1.2
 
-  Apple Core 1.3.2
+  Apple Core - 1.3.2
 
-  Arcane Arteries 0.8.2
+  Arcane Arteries - 0.8.2
 
-  Armor Chroma 1.2
+  Armor Chroma - 1.2
 
-  Automagy 0.28.2
+  Automagy - 0.28.2
 
   BetterAchievements - 0.1.0
 
@@ -39,21 +39,21 @@
 
   Biome Tweaker - 2.0.182
 
-  Blood Magic 1.3.3-17
+  Blood Magic - 1.3.3-17
 
-  Botania r1.8-249
+  Botania - r1.8-249
 
   BugTorch - 1.2.13
 
-  BuildCraft Compat 7.0.9
+  BuildCraft Compat - 7.0.9
 
   BuildCraft - 7.1.25
 
   CACTI - 1.0.1
 
-  Carpenter's Blocks v3.3.7
+  Carpenter's Blocks - v3.3.7
 
-  Chisel 2.9.5.11
+  Chisel - 2.9.5.11
 
   ChromatiCraft - V33a
 
@@ -65,11 +65,13 @@
 
   Craft Heraldry - 1.1.3
 
+  CraftTweaker - 3.3.1
+
   CreativeCore - 1.3.24
 
   CritterPet - V33a
 
-  Custom Music Discs
+  Custom Music Discs - 1.7
 
   Custom Items - 1.0.9 beta
 
@@ -91,7 +93,7 @@
 
   Excore - 1.5.3
 
-  ExpandedBaubles 2.1.4 (jss2a98aj)
+  ExpandedBaubles - 2.1.4 (jss2a98aj)
 
   ExtraTiC - 1.4.5
 
@@ -101,7 +103,7 @@
 
   Forbidden Magic - 0.575
 
-  Forgelin (GTNH)
+  Forgelin - 1.10.0 (GTNH)
 
   ForgottenRelics - 1.7.4 (jss2a98aj)
 
@@ -157,11 +159,9 @@
 
   MineMenu - 1.2.0.B44-universal
 
-  MineTweaker - 3 3.0.10B
-
   MobiusCore - 1.2.5
 
-  ModTweaker - 2 0.9.5
+  ModTweaker - 2 0.11.0
 
   Modular Powersuits - 0.11.1.117
 
@@ -185,7 +185,7 @@
 
   NotEnoughIDs - 1.4.3.5
 
-  NotEnoughItems - 2.3.15-GTNH
+  NotEnoughItems - 2.6.25-GTNH
 
   Numina - 0.4.1.106
 
@@ -223,7 +223,7 @@
 
   Squidless - 0.6.1
 
-  Starminer
+  Starminer - 1.0
 
   Storage Drawers - 1.10.9
 
@@ -237,9 +237,9 @@
 
   Thaumcraft 4 Tweaks - 1.4.7
 
-  Thaumcraft Node Tracker
+  Thaumcraft Node Tracker - 1.1.2
 
-  Thaumcraft 4 Research Tweaks (GTNH)
+  Thaumcraft 4 Research Tweaks - 1.2.0 (GTNH)
 
   Thaumic Concilium - 1.0.6
 
