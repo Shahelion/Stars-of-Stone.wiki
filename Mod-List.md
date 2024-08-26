@@ -11,7 +11,7 @@
 
   Ars Magica 2.5 - LTS-1.6.9-LE
 
-  Angelica - 1.0.0-alpha51
+  Angelica - 1.0.0-beta4
 
   AnimationAPI - 1.2.4
 
@@ -62,6 +62,8 @@
   CodeChickenCore - 1.2.1
 
   CoFHCore - 3.1.4-329
+
+  CoreTweaks - 0.3.3.2
 
   Craft Heraldry - 1.1.3
 
@@ -241,7 +243,7 @@
 
   Thaumcraft 4 Research Tweaks - 1.2.0 (GTNH)
 
-  Thaumic Concilium - 1.0.6
+  Thaumic Concilium - 1.0.8
 
   Thaumic Dyes - 1.10.6-0
 
