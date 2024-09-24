@@ -8,6 +8,10 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 -Adds Thaumcraft aspects to Blood Magic blocks and items.
 
+### Aspects of Erebus
+
+-Adds Thaumcraft aspects to The Erebus blocks, mobs, and items.
+
 ### Aspects of Twilight
 
 -Adds Thaumcraft aspects to Twilight Forest blocks and items.
@@ -51,6 +55,10 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 ### Smelting Shenanigans
 
 -Various furnace and smeltery-related recipes, including the new Tinker's Construct materials. Also, new Thaumcraft aspects for Matter Overdrive items.
+
+### TiC Raw Ores Fix
+
+-Fixes Et Futurum raw ore items smelting in the Tinker's Construct Smeltery. Recipes were all over the place.
 
 ### Too Many Items
 
