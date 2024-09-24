@@ -1,4 +1,4 @@
-**_Mod list as of v10.0.0:_**
+**_Mod list as of v11.0.0:_**
 
 
 
@@ -9,9 +9,11 @@
 
   Aether Departure - 1.06
 
-  Ars Magica 2.5 - LTS-1.6.9-LE
+  Already Decorating Fix - 1.0a
 
-  Angelica - 1.0.0-beta4
+  Ars Magica 2.5 - LTS-1.6.9-RE
+
+  Angelica - 1.0.0-beta6
 
   AnimationAPI - 1.2.4
 
@@ -29,9 +31,11 @@
 
   Automagy - 0.28.2
 
-  BetterAchievements - 0.1.0
+  Baubles Expanded - 2.1.4 (jss2a98aj)
 
-  BetterQuesting - 3.6.10-GTNH
+  BetterAchievements - 0.3.0
+
+  BetterQuesting - 3.6.20-GTNH
 
   BiblioCraft - 1.11.7
 
@@ -39,9 +43,11 @@
 
   Biome Tweaker - 2.0.182
 
-  Blood Magic - 1.3.3-17
+  Blood Magic - 1.6.6
 
   Botania - r1.8-249
+
+  Botanical Addons - 0.1.20-1
 
   BugTorch - 1.2.13
 
@@ -59,7 +65,7 @@
 
   CleanView  - v2
 
-  CodeChickenCore - 1.2.1
+  CodeChickenCore - 1.3.7
 
   CoFHCore - 3.1.4-329
 
@@ -67,7 +73,7 @@
 
   Craft Heraldry - 1.1.3
 
-  CraftTweaker - 3.3.1
+  CraftTweaker - 3.4.0
 
   CreativeCore - 1.3.24
 
@@ -79,7 +85,7 @@
 
   Custom Main Menu - 1.11.3 (GTNH)
 
-  Customizable Player Models - 0.6.17a
+  Customizable Player Models - 0.6.19a
 
   DeeperCaves - 1.0.0w
 
@@ -91,11 +97,9 @@
 
   Enchiridion 2 - 2.0.2a
 
-  Et Futurum Requiem - 2.5.1
+  Et Futurum Requiem - 2.6.0
 
   Excore - 1.5.3
-
-  ExpandedBaubles - 2.1.4 (jss2a98aj)
 
   ExtraTiC - 1.4.5
 
@@ -105,11 +109,9 @@
 
   Forbidden Magic - 0.575
 
-  Forgelin - 1.10.0 (GTNH)
-
   ForgottenRelics - 1.7.4 (jss2a98aj)
 
-  Gadomancy - 1.0.7.3
+  Gadomancy - 1.3.5
 
   Garden Stuff - 1.7.0
 
@@ -117,11 +119,11 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.2.11
+  GTNHLib - 0.5.11
 
-  Guide-API - 1.0.1-20
+  Guide-API - 1.1.0
 
-  Hardcore Ender Expansion - v1.8.6
+  Hardcore Ender Expansion - 1.11.2-GTNH
 
   Healing Sleep - 0.0-1
 
@@ -134,8 +136,6 @@
   Iguana Tinker Tweaks - 2.1.5
 
   Inventory Centerer - 0.1.3
-
-  Inventory Scanning - 1.0.11
 
   Inventory Tweaks - 1.59-DEV-156
 
@@ -157,13 +157,13 @@
 
   Minecraft Comes Alive - 5.2.2-universal
 
-  Mine & Blade: Battlegear 2: Bullseye - 1.0.8.3
+  Mine & Blade: Battlegear 2: Bullseye - 1.4.1
 
   MineMenu - 1.2.0.B44-universal
 
   MobiusCore - 1.2.5
 
-  ModTweaker - 2 0.11.0
+  ModTweaker 2 - 0.11.0
 
   Modular Powersuits - 0.11.1.117
 
@@ -175,13 +175,13 @@
 
   MysteriumLib - 1.5.6
 
-  Nature's Compass - 1.2.0
+  Nature's Compass - 1.4.4-GTNH
 
   NEI Addons - 1.12.15.41
 
   NEI Integration - 1.1.0
 
-  Nether Portal Fix - 1.1.0
+  Nether Portal Fix - 1.3.0
 
   Netherlicious - 3.0.7
 
@@ -191,7 +191,7 @@
 
   Numina - 0.4.1.106
 
-  OpenBlocks - 1.6
+  OpenBlocks - 1.10.1-GTNH
 
   OpenModsLib - 0.10.1
 
@@ -227,9 +227,13 @@
 
   Starminer - 1.0
 
-  Storage Drawers - 1.10.9
+  Storage Drawers - 1.11.4-GTNH
+
+  SuperTiC - 1.2.1
 
   Tainted Magic - 8.1.1
+
+  TC Inventory Scanning - 1.2.0-GTNH
 
   Thaumaturgical Knowledge - 0.1.5.1
 
@@ -237,29 +241,29 @@
 
   Thaumcraft NEI Plugin - 1.6A
 
-  Thaumcraft 4 Tweaks - 1.4.7
+  Thaumcraft 4 Tweaks - 1.5.24
+
+  Thaumic Boots - 1.3.9
 
   Thaumcraft Node Tracker - 1.1.2
 
-  Thaumcraft 4 Research Tweaks - 1.2.0 (GTNH)
-
-  Thaumic Concilium - 1.0.8
+  Thaumic Concilium - 1.0.9
 
   Thaumic Dyes - 1.10.6-0
 
-  Thaumic Exploration - 1.1.71-0
+  Thaumic Exploration - 1.3.5-GTNH
 
-  Thaumic Horizons - 1.5.2
+  Thaumic Horizons - 1.6.3
 
-  Thaumic Insurgence - 0.0.2.6
+  Thaumic Insurgence - 0.3.1
 
-  Thaumic Tinkerer - 2.5-553-K-0
+  Thaumic Tinkerer - 2.10.1
 
   The Erebus - 0.4.7
 
   TiC Tooltips - 1.2.4
 
-  Tinker's Construct - 1.8.5
+  Tinker's Construct - 1.12.9-GTNH
 
   TooManyKeys - v29
 
@@ -267,7 +271,7 @@
 
   TreeClimbing - V33a
 
-  Twilight Forest - 2.6.31 (GTNH)
+  Twilight Forest - 2.6.34
 
   Unimixins - 0.1.17
 
