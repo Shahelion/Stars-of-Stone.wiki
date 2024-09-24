@@ -1,4 +1,4 @@
-There are a number of dimensions in this modpack. Some of them are accessed slightly differently than normally.
+There are a number of dimensions in this modpack. Some of them are accessed slightly differently than normally. These are detailed further in the Thaumonomicon and the Quest Book.
 
 
 ## Sky
