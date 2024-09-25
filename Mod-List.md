@@ -87,7 +87,7 @@
 
   Customizable Player Models - 0.6.19a
 
-  DeeperCaves - 1.0.0w
+  DeeperCaves - 1.0.1
 
   Dimensional Doors - 2.2.5-test9
 
