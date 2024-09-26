@@ -16,10 +16,10 @@ Inflicts Slowness II for 5 seconds.
 
 
 ### Elementium: Soul Harvest
-Kills will heal the player 5% of max health, within 1 second of last hit.
+Kills will heal the player 5% of max health.
 
 
-### Dreamy: Dream Madness
+### Dreamy: Nightmare
 Causes illusory mobs to spawn around the target for 5 seconds. Only the target can see them.
 
 
