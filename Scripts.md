@@ -1,9 +1,5 @@
 _**A brief description of the various MineTweaker/ModTweaker scripts included in the pack.**_
 
-### Alchemy Fix
-
--Thaumcraft coins and nuggets. Merged into Smelting Shenanigans in v10.0.0.
-
 ### Aspects of Blood Magic
 
 -Adds Thaumcraft aspects to Blood Magic blocks and items.
@@ -35,10 +31,6 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 ### GeoChisel
 
 -Adds Chisel groups to the GeoStrata stone types, Umberstone, Persegrit, and Ravaged Bricks, allowing them to be freely interchanged (within each type) without having to use a crafting table or furnace.
-
-### Oreberry Exorcism
-
--Tinker's Construct oreberries are no longer considered metal nuggets. Merged into Smelting Shenanigans in v10.0.0.
 
 ### Rewritten Research
 
