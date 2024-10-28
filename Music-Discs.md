@@ -1,4 +1,4 @@
-There are a LOT of new music discs added in this modpack, and some of them are harder to obtain than others. This page will detail where *every single one* is found.
+There are a LOT of new music discs added in this modpack, and some of them are harder to obtain than others. This page will list where *every single one* is found.
 
 ## Crafting Table
 * Kipu
