@@ -1,6 +1,6 @@
 There are a LOT of new music discs added in this modpack, and some of them are harder to obtain than others. This page will detail where *every single one* is found.
 
-## Crafting Table:
+## Crafting Table
 * Kipu
 * Valoa
 * Tarjoamalla
@@ -10,7 +10,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Juoma
 * Sokkelo
 
-## Smeltery Casting:
+## Smeltery Casting
 * Cave Chaos
 * Cheese Dreams
 * Rustyard
@@ -22,7 +22,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Pressure Cooker
 * Pushing Onwards
 
-## Elven Trade:
+## Elven Trade
 * Oksat
 * Juke
 * Soulless
@@ -45,7 +45,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Time
 * Wayfarer
 
-## Crucible Alchemy:
+## Crucible Alchemy
 * A Quiet Place
 * Adventure Awaits
 * All For One
@@ -74,7 +74,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Voyage
 * Whispering Woods
 
-## Mob Drops:
+## Mob Drops
 * Comet
 * Deserted
 * Fire
@@ -85,7 +85,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Pigstep Remix
 
 
-## Quest Rewards:
+## Quest Rewards
 * Blue Oyster Bar Man
 * Factory
 * Feather Keeper
@@ -97,8 +97,8 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Thunder Storm
 * Wither
 
-## Chest Loot:
+## Chest Loot
 * Northern Lights
 
-## Spirit World Transmutation:
+## Spirit World Transmutation
 * Alive
