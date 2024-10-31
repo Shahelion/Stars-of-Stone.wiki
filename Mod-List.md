@@ -1,4 +1,4 @@
-**_Mod list as of v11.0.0:_**
+**_Mod list as of v11.1.0:_**
 
 
 
@@ -13,7 +13,7 @@
 
   Ars Magica 2.5 - LTS-1.6.9-RE
 
-  Angelica - 1.0.0-beta6
+  Angelica - 1.0.0-beta14
 
   AnimationAPI - 1.2.4
 
@@ -59,13 +59,13 @@
 
   Carpenter's Blocks - v3.3.7
 
-  Chisel - 2.9.5.11
+  Chisel - 2.15.3-GTNH
 
   ChromatiCraft - V33a
 
   CleanView  - v2
 
-  CodeChickenCore - 1.3.7
+  CodeChickenCore - 1.3.9
 
   CoFHCore - 3.1.4-329
 
@@ -79,6 +79,8 @@
 
   CritterPet - V33a
 
+  CTMLib - 1.4.5
+
   Custom Music Discs - 1.7
 
   Custom Items - 1.0.9 beta
@@ -87,7 +89,9 @@
 
   Customizable Player Models - 0.6.19a
 
-  DeeperCaves - 1.0.1
+  DeeperCaves - 0.4.2 - actually 1.0.2
+
+  Description Tags - 1.0
 
   Dimensional Doors - 2.2.5-test9
 
@@ -108,6 +112,8 @@
   Floocraft - 1.7
 
   Forbidden Magic - 0.575
+
+  Forge Multipart 1.5.0
 
   ForgottenRelics - 1.7.4 (jss2a98aj)
 
@@ -145,7 +151,7 @@
 
   LLibrary - 1.5.1
 
-  Logistics Pipes - 0.10.0.79
+  Logistics Pipes - 1.2.34-GTNH
 
   LookingGlass - 0.2.0.01
 
@@ -167,6 +173,8 @@
 
   Modular Powersuits - 0.11.1.117
 
+  ModularUI - 2.1.14
+
   Mouse Tweaks - 2.4.4
 
   Mowzie's Mobs - 1.2.99
@@ -187,7 +195,7 @@
 
   NotEnoughIDs - 1.4.3.5
 
-  NotEnoughItems - 2.6.25-GTNH
+  NotEnoughItems - 2.6.42-GTNH
 
   Numina - 0.4.1.106
 
