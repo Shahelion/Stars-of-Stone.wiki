@@ -1,4 +1,4 @@
-**_Mod list as of v11.1.0:_**
+**_Mod list as of v11.3.0:_**
 
 
 
@@ -9,11 +9,15 @@
 
   Aether Departure - 1.06
 
+  ASJCore - 1.4.2.2
+
+  Alfheim - 60
+
   Already Decorating Fix - 1.0a
 
-  Ars Magica 2.5 - LTS-1.6.9-RE
+  Ars Magica 2.5 - LTS-1.7.5-RE
 
-  Angelica - 1.0.0-beta14
+  Angelica - 1.0.0-beta28
 
   AnimationAPI - 1.2.4
 
@@ -23,11 +27,9 @@
 
   Antique Atlas Overlay - 1.2
 
-  Apple Core - 1.3.2
+  Apple Core - 3.3.4
 
   Arcane Arteries - 0.8.2
-
-  Armor Chroma - 1.2
 
   Automagy - 0.28.2
 
@@ -43,7 +45,7 @@
 
   Biome Tweaker - 2.0.182
 
-  Blood Magic - 1.6.6
+  Blood Magic - 1.3.3
 
   Botania - r1.8-249
 
@@ -63,9 +65,7 @@
 
   ChromatiCraft - V33a
 
-  CleanView  - v2
-
-  CodeChickenCore - 1.3.9
+  CodeChickenCore - 1.4.1
 
   CoFHCore - 3.1.4-329
 
@@ -99,9 +99,11 @@
 
   DragonAPI - V33b
 
+  Dynamic Surroundings - 1.0.6.4
+
   Enchiridion 2 - 2.0.2a
 
-  Et Futurum Requiem - 2.6.0
+  Et Futurum Requiem - 2.6.2
 
   Excore - 1.5.3
 
@@ -111,7 +113,7 @@
 
   Floocraft - 1.7
 
-  Forbidden Magic - 0.575
+  Forbidden Magic - 0.7.0 (GTNH)
 
   Forge Multipart 1.5.0
 
@@ -125,9 +127,9 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.5.11
+  GTNHLib - 0.6.2
 
-  Guide-API - 1.1.0
+  Guide-API - 1.0.1-20
 
   Hardcore Ender Expansion - 1.11.2-GTNH
 
@@ -135,17 +137,19 @@
 
   HEXCraft - 0.13.2
 
+  Hodgepodge - 2.5.89
+
   Icarus - 1.0.6-hotfix
 
   iChun Util - 4.2.2
 
   Iguana Tinker Tweaks - 2.1.5
 
-  Inventory Centerer - 0.1.3
-
   Inventory Tweaks - 1.59-DEV-156
 
   IvToolkit - 1.2.1
+
+  LegendGear 2 - 2.b.2.1
 
   LevelUp - 0.10
 
@@ -157,9 +161,11 @@
 
   Lunatrius Core - 1.1.2.21-universal
 
+  Magical Decorations - 0.3.5
+
   Mantle - 0.3.2
 
-  Matter Overdrive - 0.4.4
+  Matter Megadrive - 1.1
 
   Minecraft Comes Alive - 5.2.2-universal
 
@@ -179,6 +185,8 @@
 
   Mowzie's Mobs - 1.2.99
 
+  Music Choices - 1.3
+
   Mystcraft - 0.12.3.04
 
   MysteriumLib - 1.5.6
@@ -192,6 +200,8 @@
   Nether Portal Fix - 1.3.0
 
   Netherlicious - 3.0.7
+
+  NoDamI - 1.0
 
   NotEnoughIDs - 1.4.3.5
 
@@ -223,7 +233,7 @@
 
   Schematica - 1.7.6.131-universal
 
-  Security Craft - 1.8.15
+  Security Craft - 1.8.15 (quentin452)
 
   Sonar Core - 1.1.0
 
@@ -241,8 +251,6 @@
 
   Tainted Magic - 8.1.1
 
-  TC Inventory Scanning - 1.2.0-GTNH
-
   Thaumaturgical Knowledge - 0.1.5.1
 
   Thaumcraft - 4.2.3.5
@@ -255,7 +263,7 @@
 
   Thaumcraft Node Tracker - 1.1.2
 
-  Thaumic Concilium - 1.0.9
+  Thaumic Concilium - 1.0.11
 
   Thaumic Dyes - 1.10.6-0
 
@@ -265,7 +273,7 @@
 
   Thaumic Insurgence - 0.3.1
 
-  Thaumic Tinkerer - 2.10.1
+  Thaumic Tinkerer - 2.11.2 (GTNH)
 
   The Erebus - 0.4.7
 
@@ -273,7 +281,7 @@
 
   Tinker's Construct - 1.12.9-GTNH
 
-  TooManyKeys - v29
+  TooManyKeys - v29 (Custom)
 
   Traveller's Gear - 1.16.6
 
@@ -281,7 +289,7 @@
 
   Twilight Forest - 2.6.34
 
-  Unimixins - 0.1.17
+  Unimixins - 0.1.19
 
   Waystones - 1.0.12
 
@@ -291,7 +299,7 @@
 
   Witches Dreams - v0.4
 
-  Witching Gadgets 1.3.0-LE
+  Witching Gadgets 1.2.9KC
 
   Xaero's Minimap - 21.10.41
 
