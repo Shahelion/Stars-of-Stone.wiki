@@ -239,8 +239,6 @@
 
   Sound Filters - 0.8
 
-  Sound Reloader - 1.1
-
   Squidless - 0.6.1
 
   Starminer - 1.0
