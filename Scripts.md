@@ -24,10 +24,6 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 -Miscellaneous recipe changes and conflict fixes.
 
-### Enchiridion
-
--Recipes for custom Enchiridion guidebooks.
-
 ### GeoChisel
 
 -Adds Chisel groups to the GeoStrata stone types, Umberstone, Persegrit, and Ravaged Bricks, allowing them to be freely interchanged (within each type) without having to use a crafting table or furnace.
@@ -51,7 +47,3 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 ### TiC Raw Ores Fix
 
 -Fixes Et Futurum raw ore items smelting in the Tinker's Construct Smeltery. Recipes were all over the place.
-
-### Too Many Items
-
--Hides several item types from NEI by default: Microblocks, Mob Spawners, BC Facades, Spawn Eggs, Geostrata Stairs & Slabs. The hidden items are still visible in the creative mode tabs.
