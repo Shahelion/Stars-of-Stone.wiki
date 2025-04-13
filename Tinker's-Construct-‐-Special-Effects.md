@@ -4,6 +4,8 @@ The tooltips on the materials aren't entirely correct, but I do not yet know how
 
 And yes, they can be combined. If a future update gives the ability to specify tool parts for these effects, they will likely be moved to the tool head or handle parts to limit combinations somewhat.
 
+Additionally, certain materials have better stats when refined through a smeltery, instead of crafting parts by hand. These include Manasteel, Terrasteel, and Elementium, for now.
+
 
 
 
