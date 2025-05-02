@@ -38,6 +38,7 @@ Building Blocks: Anything, as long as something nearby is on fire.
 
 ## The Sunscorned
 You must never be under the open sky. Optional: only limited during the day.
+
 This is the only one that has a pre-existing method of enforcement, via Witchery's Vampirism. Feel free to give yourself the first level with the Vampirism Token. This will cause you to burn to death instantly in sunlight, at first.
 
 Heart Block & Building Blocks: Anything. This challenge has a different restriction.
