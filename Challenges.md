@@ -1,6 +1,6 @@
 Inspired by the Tree Spirit Challenge, these are optional and based on the honor system, as I do not have the slightest idea how I would make a mod that could support all of these at once. The rules will be laid out, follow them as you see fit.
 
-## General Rules:
+## General Rules
 
 The player will have a Heart Block, which is the core of their operations. If this is destroyed, it's over. Only really applicable in situations with other players, or if you decide to add particularly destructive mobs.
 
