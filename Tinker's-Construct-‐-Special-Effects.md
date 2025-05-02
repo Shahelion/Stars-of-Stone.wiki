@@ -9,7 +9,7 @@ Additionally, certain materials have better stats when refined through a smelter
 
 
 
-### Bedrock: Weight of the World.
+### Bedrock: Weight of the World
 Inflicts Slowness II for 5 seconds.
 
 
