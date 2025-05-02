@@ -44,6 +44,8 @@ This is the only one that has a pre-existing method of enforcement, via Witchery
 Heart Block & Building Blocks: Anything. This challenge has a different restriction.
 
 ## The Stargazer
-You must be under the open sky at all times. Optional: transparent blocks allowed overhead. Dimensions that are entirely enclosed (such as the Nether) are either impossible to enter, or require certain blocks placed nearby (personal choice).
+You must be under the open sky at all times. Optional: transparent blocks allowed overhead. 
+
+Dimensions that are entirely enclosed (such as the Nether) are either impossible to enter, or require certain blocks placed nearby (personal choice).
 
 Heart Block & Building Blocks: Anything. This challenge has a different restriction.
