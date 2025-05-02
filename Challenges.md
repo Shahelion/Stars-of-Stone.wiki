@@ -4,7 +4,7 @@ Inspired by the Tree Spirit Challenge, these are optional and based on the honor
 
 The player will have a Heart Block, which is the core of their operations. If this is destroyed, it's over. Only really applicable in situations with other players, or if you decide to add particularly destructive mobs.
 
-The player has Building Blocks, they must be within a certain distance of these at all times. Certain exceptions exist, such as building a large enclosure of Building Blocks to allow freedom of movement within. If leaving this range is absolutely necessary, an Elixir of Severance (Nausea, Weakness, Slowness, & Poison) can be crafted, granting freedom of movement while afflicted with its effects (again, honor system, for now).
+The player has Building Blocks, they must be within a certain distance of these at all times. Certain exceptions exist, such as building a large enclosure of Building Blocks to allow freedom of movement within.
 
 
 
