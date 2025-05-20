@@ -9,15 +9,15 @@
 
   Aether Departure - 1.06
 
-  ASJCore - 1.4.2.2
+  ASJCore - 1.4.3.1
 
   Alfheim - 60
 
   Already Decorating Fix - 1.0a
 
-  Ars Magica 2.5 - LTS-1.7.5-RE
+  Ars Magica 2.5 - LTS-1.7.6-RE
 
-  Angelica - 1.0.0-beta28
+  Angelica - 1.0.0-beta40
 
   AnimationAPI - 1.2.4
 
@@ -31,13 +31,17 @@
 
   Arcane Arteries - 0.8.2
 
+  Aqua Acrobatics - 0.0.2
+
   Automagy - 0.28.2
 
   Baubles Expanded - 2.1.4 (jss2a98aj)
 
   BetterAchievements - 0.3.0
 
-  BetterQuesting - 3.6.20-GTNH
+  BetterQuesting - 3.7.4-GTNH
+
+  Better Sleeping - 1.2.27
 
   BiblioCraft - 1.11.7
 
@@ -61,9 +65,13 @@
 
   Carpenter's Blocks - v3.3.7
 
-  Chisel - 2.15.3-GTNH
+  Chisel - 2.16.2-GTNH
 
   ChromatiCraft - V33a
+
+  Chromatifixes - 1.8.0
+
+  ChC-Zaifix - 1.1
 
   CodeChickenCore - 1.4.1
 
@@ -127,13 +135,15 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.6.2
+  GTNHLib - 0.6.22
 
   Guide-API - 1.0.1-20
 
-  Hardcore Ender Expansion - 1.11.2-GTNH
+  Hardcore Ender Expansion - 1.12.3-GTNH
 
   Healing Sleep - 0.0-1
+
+  Heart Crystal - 1.1.1
 
   HEXCraft - 0.13.2
 
@@ -161,6 +171,8 @@
 
   Lunatrius Core - 1.1.2.21-universal
 
+  lwjgl3ify - 2.1.7
+
   Magical Decorations - 0.3.5
 
   Mantle - 0.3.2
@@ -174,6 +186,8 @@
   MineMenu - 1.2.0.B44-universal
 
   MobiusCore - 1.2.5
+
+  Modern Key Binding - 2.1.0
 
   ModTweaker 2 - 0.11.0
 
@@ -199,13 +213,13 @@
 
   Nether Portal Fix - 1.3.0
 
-  Netherlicious - 3.0.7
+  Netherlicious - 3.2.8
 
   NoDamI - 1.0
 
   NotEnoughIDs - 1.4.3.5
 
-  NotEnoughItems - 2.6.42-GTNH
+  NotEnoughItems - 2.7.25-GTNH
 
   Numina - 0.4.1.106
 
@@ -229,7 +243,11 @@
 
   Resource Loader - 1.3
 
+  Roguelike Dungeons - 1.5.0b
+
   RotaryCraft - V33a
+
+  Salis Arcana - 2.1.0
 
   Schematica - 1.7.6.131-universal
 
@@ -238,6 +256,8 @@
   Sonar Core - 1.1.0
 
   Sound Filters - 0.8
+
+  spark - 1.10.19
 
   Squidless - 0.6.1
 
@@ -255,9 +275,9 @@
 
   Thaumcraft NEI Plugin - 1.6A
 
-  Thaumcraft 4 Tweaks - 1.5.24
+  Thaumcraft 4 Tweaks - 1.5.34
 
-  Thaumic Boots - 1.3.9
+  Thaumic Boots - 1.4.4
 
   Thaumcraft Node Tracker - 1.1.2
 
@@ -271,7 +291,7 @@
 
   Thaumic Insurgence - 0.3.1
 
-  Thaumic Tinkerer - 2.11.2 (GTNH)
+  Thaumic Tinkerer - 2.11.7 (GTNH)
 
   The Erebus - 0.4.7
 
@@ -285,11 +305,13 @@
 
   TreeClimbing - V33a
 
-  Twilight Forest - 2.6.34
+  Twilight Forest - 2.7.5
 
   Unimixins - 0.1.19
 
   Waystones - 1.0.12
+
+  WDMLA - 2.7.2
 
   Witchery - 0.24.1
 
