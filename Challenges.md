@@ -17,14 +17,14 @@ Heart Block: Your original tree, grown from a sapling.
 
 Building Blocks: Wood of the type you have chosen. I recommend choosing a tree that does not often generate naturally.
 
-## The Architect
+## The Stoneshaper
 Select a type of stone (basalt, opal, blackstone, etc). Most stone types can be interchanged via chiselling their cobble form, so cobble generators will be of use.
 
 Heart Block: Build an obelisk of your chosen stone type.
 
 Building Blocks: Any variant of your chosen stone type (smooth, bricks, etc).
 
-## The Undine
+## The Tidecaller
 You must always be near a still or flowing block of water. Up to you whether tanks and pipes of water also count. For added difficulty, choose a different fluid. Optional alternative: find some way to breathe water instead of air (drowning while in air).
 
 Heart Block: A small protected pool, 2x2 or 3x3. Alternately, a tank filled with water that must never run out.
