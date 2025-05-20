@@ -1,6 +1,6 @@
 Inspired by the Tree Spirit Challenge, these are optional and based on the honor system, as I do not have the slightest idea how I would make a mod that could support all of these at once. The rules will be laid out, follow them as you see fit.
 
-At some point in the near future, I plan to make structures that the player can generate to function as a Heart Block/Core Location for each challenge. These will not be naturally-generating, only on demand. Alternately, I may have quests in the quest book to give starting materials for each challenge.
+The quest book contains optional challenge quests that will give some basic starting materials for the challenge of your choice, available right from the start. Find them in the Path of the Explorer.
 
 ## General Rules
 
