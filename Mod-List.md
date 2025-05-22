@@ -37,6 +37,8 @@
 
   Baubles Expanded - 2.1.4 (jss2a98aj)
 
+  Bauble Tweaks - 1.3.0
+
   BetterAchievements - 0.3.0
 
   BetterQuesting - 3.7.4-GTNH
@@ -69,7 +71,7 @@
 
   ChromatiCraft - V33a
 
-  Chromatifixes - 1.8.0
+  Chromatifixes - 1.9.0
 
   ChC-Zaifix - 1.1
 
