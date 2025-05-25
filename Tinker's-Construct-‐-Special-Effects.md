@@ -8,8 +8,8 @@ Additionally, certain materials have better stats when refined through a smelter
 
 
 
-### Amethyst: Splintering Slash
-10% chance to deal extra damage.
+### Amethyst: Shattering Slash
+10% chance to deal extra piercing damage.
 
 
 ### Bedrock: Weight of the World
