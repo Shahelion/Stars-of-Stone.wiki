@@ -8,13 +8,16 @@ Additionally, certain materials have better stats when refined through a smelter
 
 
 
+### Amethyst: Splintering Slash
+10% chance to deal extra damage.
+
 
 ### Bedrock: Weight of the World
 Inflicts Slowness II for 5 seconds.
 
 
 ### Bone: Splintering Slash
-25% chance to deal extra damage.
+2% chance to deal extra damage.
 
 
 ### Elementium: Soul Harvest
@@ -30,7 +33,7 @@ Target has an increased chance to burst into flames, especially in hot biomes.
 
 
 ### Flint: Splintering Slash
-10% chance to deal extra damage.
+5% chance to deal extra damage.
 
 
 ### Glue: Sticky Situation
