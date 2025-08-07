@@ -96,6 +96,17 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * The Ender Dragon
 * Thunder Storm
 * Wither
+* Overture of Wind
+* Canon of Thunder
+* Waltz of Darkness
+* Hymn of Ice
+* The Wight to Remain
+* Rhythmortis
+* Disco Descent
+* March of the Profane
+* Dance of the Decorous
+* Magnetic Circuit
+* Lava Chicken
 
 ## Chest Loot
 * Northern Lights
