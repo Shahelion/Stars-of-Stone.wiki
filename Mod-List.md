@@ -1,4 +1,4 @@
-**_Mod list as of v11.4.1:_**
+**_Mod list as of v12.0.0:_**
 
 
 
@@ -7,21 +7,23 @@
 
   Additional Buildcraft Objects - BC7.1release4.0.13
 
+  Adjachest - 0.9.9.9beta10
+
+  Advanced Botany - 1.3.1.7
+
   Aether Departure - 1.06
 
-  ASJCore - 1.4.3.1
+  ASJCore - 1.5.0.1
 
-  Alfheim - 60
+  Alfheim - 61
 
   Already Decorating Fix - 1.0a
 
   Ars Magica 2.5 - LTS-1.7.6-RE
 
-  Angelica - 1.0.0-beta40
+  Angelica - 1.0.0-beta52
 
   AnimationAPI - 1.2.4
-
-  AntiIdConflict - 1.3.5
 
   Antique Atlas - 4.4.5
 
@@ -31,17 +33,23 @@
 
   Arcane Arteries - 0.8.2
 
-  Aqua Acrobatics - 0.0.2
+  Aqua Acrobatics - 0.0.6
 
   Automagy - 0.28.2
 
-  Baubles Expanded - 2.1.4 (jss2a98aj)
+  ArchaicFix - 0.7.6
+
+  Backhand - 1.6.39-GTNH
+
+  Battlegear - 1.5.5-backhand-GTNH
+
+  Baubles Expanded - 2.2.1
 
   Bauble Tweaks - 1.3.0
 
   BetterAchievements - 0.3.0
 
-  BetterQuesting - 3.7.4-GTNH
+  BetterQuesting - 3.7.11-GTNH
 
   Better Sleeping - 1.2.27
 
@@ -53,15 +61,15 @@
 
   Blood Magic - 1.3.3
 
-  Botania - r1.8-249
+  Botania - 1.12.21-GTNH
 
   Botanical Addons - 0.1.20-1
 
-  BugTorch - 1.2.13
+  BugTorch - 1.2.14
 
-  BuildCraft Compat - 7.0.9
+  BuildCraft Compat - 7.1.18-GTNH
 
-  BuildCraft - 7.1.25
+  BuildCraft - 7.1.44-GTNH
 
   CACTI - 1.0.1
 
@@ -75,7 +83,7 @@
 
   ChC-Zaifix - 1.1
 
-  CodeChickenCore - 1.4.1
+  CodeChickenCore - 1.4.3-GTNH
 
   CoFHCore - 3.1.4-329
 
@@ -83,9 +91,7 @@
 
   Craft Heraldry - 1.1.3
 
-  CraftTweaker - 3.4.0
-
-  CreativeCore - 1.3.24
+  CraftTweaker - 3.4.2-GTNH
 
   CritterPet - V33a
 
@@ -97,15 +103,13 @@
 
   Custom Main Menu - 1.11.3 (GTNH)
 
-  Customizable Player Models - 0.6.19a
+  Customizable Player Models - 0.6.23a
 
-  DeeperCaves - 0.4.2 - actually 1.0.2
+  DeeperCaves - 1.0.2
 
   Description Tags - 1.0
 
   Dimensional Doors - 2.2.5-test9
-
-  Ding - v2
 
   DragonAPI - V33b
 
@@ -115,21 +119,17 @@
 
   Et Futurum Requiem - 2.6.2
 
-  Excore - 1.5.3
-
   ExtraTiC - 1.4.5
-
-  Farlands Restored Remastered - 2.0.0-pre1-master.3+986bd286b0
 
   Floocraft - 1.7
 
-  Forbidden Magic - 0.7.0 (GTNH)
+  Forbidden Magic - 0.8.1-GTNH
 
   Forge Multipart 1.5.0
 
   ForgottenRelics - 1.7.4 (jss2a98aj)
 
-  Gadomancy - 1.3.5
+  Gadomancy - 1.4.7-GTNH
 
   Garden Stuff - 1.7.0
 
@@ -137,11 +137,11 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.6.22
+  GTNHLib - 0.6.38
 
   Guide-API - 1.0.1-20
 
-  Hardcore Ender Expansion - 1.12.3-GTNH
+  Hardcore Ender Expansion - 1.12.13-GTNH
 
   Healing Sleep - 0.0-1
 
@@ -153,13 +153,13 @@
 
   Icarus - 1.0.6-hotfix
 
-  iChun Util - 4.2.2
-
-  Iguana Tinker Tweaks - 2.1.5
+  Iguana Tinker Tweaks - 2.6.5-GTNH
 
   Inventory Tweaks - 1.59-DEV-156
 
   IvToolkit - 1.2.1
+
+  LaunchGUI - 2.0-18
 
   LegendGear 2 - 2.b.2.1
 
@@ -167,7 +167,7 @@
 
   LLibrary - 1.5.1
 
-  Logistics Pipes - 1.2.34-GTNH
+  Logistics Pipes - 1.4.23-GTNH-pre
 
   LookingGlass - 0.2.0.01
 
@@ -183,11 +183,7 @@
 
   Minecraft Comes Alive - 5.2.2-universal
 
-  Mine & Blade: Battlegear 2: Bullseye - 1.4.1
-
   MineMenu - 1.2.0.B44-universal
-
-  MobiusCore - 1.2.5
 
   Modern Key Binding - 2.1.0
 
@@ -195,7 +191,7 @@
 
   Modular Powersuits - 0.11.1.117
 
-  ModularUI - 2.1.14
+  ModularUI - 2.2.16-GTNH
 
   Mouse Tweaks - 2.4.4
 
@@ -207,7 +203,7 @@
 
   MysteriumLib - 1.5.6
 
-  Nature's Compass - 1.4.4-GTNH
+  Nature's Compass - 1.5.0-GTNH
 
   NEI Addons - 1.12.15.41
 
@@ -221,11 +217,11 @@
 
   NotEnoughIDs - 1.4.3.5
 
-  NotEnoughItems - 2.7.25-GTNH
+  NotEnoughItems - 2.7.72-GTNH
 
   Numina - 0.4.1.106
 
-  OpenBlocks - 1.10.1-GTNH
+  OpenBlocks - 1.11.7-GTNH
 
   OpenModsLib - 0.10.1
 
@@ -241,15 +237,15 @@
 
   Recurrent Complex - 0.9.7.1.1
 
-  Remote IO - 2.4.0-universal
+  Remote IO - 2.7.5-GTNH
 
   Resource Loader - 1.3
 
-  Roguelike Dungeons - 1.5.0b
+  Roguelike Dungeons - 1.6.6-GTNH
 
   RotaryCraft - V33a
 
-  Salis Arcana - 2.1.0
+  Salis Arcana - 2.2.0
 
   Schematica - 1.7.6.131-universal
 
@@ -259,15 +255,13 @@
 
   Sound Filters - 0.8
 
-  spark - 1.10.19
-
   Squidless - 0.6.1
 
   Starminer - 1.0
 
-  Storage Drawers - 1.11.4-GTNH
+  Storage Drawers - 2.1.6-GTNH
 
-  SuperTiC - 1.2.1
+  SuperTiC - 1.5.0-GTNH
 
   Tainted Magic - 8.1.1
 
@@ -287,29 +281,27 @@
 
   Thaumic Dyes - 1.10.6-0
 
-  Thaumic Exploration - 1.3.5-GTNH
+  Thaumic Exploration - 1.4.3-GTNH
 
-  Thaumic Horizons - 1.6.3
+  Thaumic Horizons - 1.7.6-GTNH
 
   Thaumic Insurgence - 0.3.1
 
-  Thaumic Tinkerer - 2.11.7 (GTNH)
+  Thaumic Tinkerer - 2.11.20-GTNH
 
   The Erebus - 0.4.7
 
-  TiC Tooltips - 1.2.4
+  TiC Tooltips - 1.4.0-GTNH
 
-  Tinker's Construct - 1.12.9-GTNH
-
-  TooManyKeys - v29 (Custom)
+  Tinker's Construct - 1.13.47-GTNH-pre
 
   Traveller's Gear - 1.16.6
 
   TreeClimbing - V33a
 
-  Twilight Forest - 2.7.5
+  Twilight Forest - 2.7.8-GTNH
 
-  Unimixins - 0.1.19
+  Unimixins - 0.1.22
 
   Waystones - 1.0.12
 
@@ -319,7 +311,7 @@
 
   Witchery Patch - 1.0.0
 
-  Witches Dreams - v0.4
+  Witches Dreams - v0.5
 
   Witching Gadgets 1.2.9KC
 
