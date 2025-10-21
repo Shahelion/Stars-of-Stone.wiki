@@ -20,12 +20,12 @@ Inflicts Slowness II for 5 seconds.
 2% chance to deal extra damage.
 
 
-### Elementium: Soul Harvest
-Kills will heal the player 5% of max health.
-
-
 ### Dreamy: Nightmare
 Causes illusory mobs to spawn around the target for 5 seconds. Only the target can see them.
+
+
+### Elementium: Soul Harvest
+Kills will heal the player 5% of max health.
 
 
 ### Fiery: Overheat
@@ -35,6 +35,9 @@ Target has an increased chance to burst into flames, especially in hot biomes.
 ### Flint: Splintering Slash
 5% chance to deal extra damage.
 
+
+### Galadrium: Fae Fortune
+5% chance to apply extra fortune/looting effect on the killing blow.
 
 ### Glue: Sticky Situation
 50% chance to inflict Slowness V for 10 seconds.
@@ -47,6 +50,9 @@ Hits grant 2 seconds of Resistance II to the player.
 ### Manasteel: Magic Siphon
 50% chance to increase Mana Regen for 2 seconds (applies to Ars Magica mana, not Botania mana).
 
+
+### Mauftrium: Fae Fortune
+5% chance to apply extra fortune/looting effect on the killing blow.
 
 ### Heraspec: Null Magic
 Seals the target's LP Network for 2 seconds.
