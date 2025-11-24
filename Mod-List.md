@@ -1,4 +1,4 @@
-**_Mod list as of v12.0.0:_**
+**_Mod list as of v13.0.0:_**
 
 
 
@@ -11,17 +11,15 @@
 
   Advanced Botany - 1.3.1.7
 
-  Aether Departure - 1.06
+  Aether Legacy Departure - 1.1.1
 
-  ASJCore - 1.5.0.1
+  ASJCore - 1.5.2.2
 
-  Alfheim - 61
+  Alfheim - 63
 
   Already Decorating Fix - 1.0a
 
   Ars Magica 2.5 - LTS-1.7.6-RE
-
-  Angelica - 1.0.0-beta52
 
   AnimationAPI - 1.2.4
 
@@ -29,9 +27,13 @@
 
   Antique Atlas Overlay - 1.2
 
+  Antiquities - 0.2.45
+
   Apple Core - 3.3.4
 
   Arcane Arteries - 0.8.2
+
+  Archisections - V33a
 
   Aqua Acrobatics - 0.0.6
 
@@ -39,13 +41,15 @@
 
   ArchaicFix - 0.7.6
 
-  Backhand - 1.6.39-GTNH
+  Backhand - 1.8.0-GTNH
 
-  Battlegear - 1.5.5-backhand-GTNH
+  Battlegear - 1.6.3-backhand-GTNH
 
-  Baubles Expanded - 2.2.1
+  Baubles Expanded - 2.2.3-GTNH
 
-  Bauble Tweaks - 1.3.0
+  Bauble Tweaks - 7
+
+  Beddium - 1.0.5-j21
 
   BetterAchievements - 0.3.0
 
@@ -61,7 +65,9 @@
 
   Blood Magic - 1.3.3
 
-  Botania - 1.12.21-GTNH
+  Book Editor - 1.2
+
+  Botania - 1.13.4-GTNH
 
   Botanical Addons - 0.1.20-1
 
@@ -75,13 +81,15 @@
 
   Carpenter's Blocks - v3.3.7
 
+  Catwalks - 1.1.0
+
   Chisel - 2.16.2-GTNH
 
   ChromatiCraft - V33a
 
   Chromatifixes - 1.9.0
 
-  ChC-Zaifix - 1.1
+  ChunkAPI - 0.6.4
 
   CodeChickenCore - 1.4.3-GTNH
 
@@ -109,7 +117,7 @@
 
   Description Tags - 1.0
 
-  Dimensional Doors - 2.2.5-test9
+  Dimensional Doors X - 1.0.0
 
   DragonAPI - V33b
 
@@ -117,13 +125,21 @@
 
   Enchiridion 2 - 2.0.2a
 
+  EndlessIDs - 1.6.14
+
   Et Futurum Requiem - 2.6.2
 
   ExtraTiC - 1.4.5
 
+  FalsePatternLib - 1.9.0
+
+  FalseTweaks - 4.1.1
+
+  Fancy Fluid Storage - 1.3.7
+
   Floocraft - 1.7
 
-  Forbidden Magic - 0.8.1-GTNH
+  Forbidden Magic - 0.9.4-GTNH
 
   Forge Multipart 1.5.0
 
@@ -137,7 +153,7 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.6.38
+  GTNHLib - 0.7.0
 
   Guide-API - 1.0.1-20
 
@@ -148,6 +164,8 @@
   Heart Crystal - 1.1.1
 
   HEXCraft - 0.13.2
+
+  Hex Text - 1.2
 
   Hodgepodge - 2.5.89
 
@@ -171,15 +189,21 @@
 
   LookingGlass - 0.2.0.01
 
+  LootGames - 2.2.4
+
+  Lumi - 1.2.0
+
   Lunatrius Core - 1.1.2.21-universal
 
   lwjgl3ify - 2.1.7
+
+  Magia Naturalis - 0.5.0
 
   Magical Decorations - 0.3.5
 
   Mantle - 0.3.2
 
-  Matter Megadrive - 1.1
+  Matter Megadrive - 1.2
 
   Minecraft Comes Alive - 5.2.2-universal
 
@@ -201,7 +225,7 @@
 
   Mystcraft - 0.12.3.04
 
-  MysteriumLib - 1.5.6
+  Mycelium - 2.1
 
   Nature's Compass - 1.5.0-GTNH
 
@@ -215,15 +239,17 @@
 
   NoDamI - 1.0
 
-  NotEnoughIDs - 1.4.3.5
+  NotEnoughItems - 2.8.26-GTNH
 
-  NotEnoughItems - 2.7.72-GTNH
+  NotEnoughKeys - 3.0.0b45
 
   Numina - 0.4.1.106
 
   OpenBlocks - 1.11.7-GTNH
 
   OpenModsLib - 0.10.1
+
+  Plonk - 10.0.4
 
   Practical Logistics - 0.2.1
 
@@ -239,7 +265,11 @@
 
   Remote IO - 2.7.5-GTNH
 
+  RemoveHUDbutNotHand - 2.0.1.0
+
   Resource Loader - 1.3
+
+  Rift Flux - 85.0
 
   Roguelike Dungeons - 1.6.6-GTNH
 
@@ -259,9 +289,9 @@
 
   Starminer - 1.0
 
-  Storage Drawers - 2.1.6-GTNH
+  Storage Drawers - 2.2.0
 
-  SuperTiC - 1.5.0-GTNH
+  SuperTiC - 1.2.1
 
   Tainted Magic - 8.1.1
 
@@ -283,7 +313,7 @@
 
   Thaumic Exploration - 1.4.3-GTNH
 
-  Thaumic Horizons - 1.7.6-GTNH
+  Thaumic Horizons - 1.8.4
 
   Thaumic Insurgence - 0.3.1
 
@@ -293,21 +323,29 @@
 
   TiC Tooltips - 1.4.0-GTNH
 
-  Tinker's Construct - 1.13.47-GTNH-pre
+  Tinker's Construct - 1.14.4-GTNH
+
+  Translocators - 1.1.2.16
 
   Traveller's Gear - 1.16.6
 
+  Traveller's Gear Neo - 1.2.4-GTNH
+
   TreeClimbing - V33a
 
-  Twilight Forest - 2.7.8-GTNH
+  Twilight Forest - 2.7.13-GTNH
 
-  Unimixins - 0.1.22
+  Unimixins - 0.1.23
+
+  Village Names - 4.4.13
 
   Waystones - 1.0.12
 
   WDMLA - 2.7.2
 
   Witchery - 0.24.1
+
+  Witchery Extras - 1.4.1-pre
 
   Witchery Patch - 1.0.0
 
@@ -318,5 +356,7 @@
   Xaero's Minimap - 21.10.41
 
   Xaero's World Map - 1.14.1.31
+
+  YAMCore - 0.7.1
 
   Zelda Sword Skills - 2.5.1
