@@ -30,7 +30,7 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 ### Ruma Kemposhaki
 
--New alchemy system, reagents and potion combinations. Uses Blood Magic brewing stand.
+-New alchemy system, reagents and potion combinations. Uses Blood Magic brewing stand. NOTE: In v14.0.0, the reagent crucible recipes were moved to zRewritten Research to go with their new research entries. This script still contains the potion combinations.
 
 ### Scriptum Incarnae
 
