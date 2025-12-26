@@ -1,4 +1,4 @@
-**_Mod list as of v13.0.0:_**
+**_Mod list as of v14.0.0:_**
 
 
 
@@ -41,11 +41,11 @@
 
   ArchaicFix - 0.7.6
 
-  Backhand - 1.8.0-GTNH
+  Backhand - 1.8.2-GTNH
 
   Battlegear - 1.6.3-backhand-GTNH
 
-  Baubles Expanded - 2.2.3-GTNH
+  Baubles Expanded - 2.2.6-GTNH
 
   Bauble Tweaks - 7
 
@@ -53,7 +53,7 @@
 
   BetterAchievements - 0.3.0
 
-  BetterQuesting - 3.7.11-GTNH
+  BetterQuesting - 3.8.14-GTNH
 
   Better Sleeping - 1.2.27
 
@@ -63,11 +63,11 @@
 
   Biome Tweaker - 2.0.182
 
-  Blood Magic - 1.3.3
+  Blood Magic - 1.8.5-GTNH
 
   Book Editor - 1.2
 
-  Botania - 1.13.4-GTNH
+  Botania - 1.13.6-GTNH
 
   Botanical Addons - 0.1.20-1
 
@@ -83,7 +83,7 @@
 
   Catwalks - 1.1.0
 
-  Chisel - 2.16.2-GTNH
+  Chisel - 2.17.9-GTNH
 
   ChromatiCraft - V33a
 
@@ -111,7 +111,7 @@
 
   Custom Main Menu - 1.11.3 (GTNH)
 
-  Customizable Player Models - 0.6.23a
+  Custom Player Models - 0.6.25b
 
   DeeperCaves - 1.0.2
 
@@ -131,9 +131,9 @@
 
   ExtraTiC - 1.4.5
 
-  FalsePatternLib - 1.9.0
+  FalsePatternLib - 1.10.5
 
-  FalseTweaks - 4.1.1
+  FalseTweaks - 4.3.1
 
   Fancy Fluid Storage - 1.3.7
 
@@ -153,7 +153,7 @@
 
   Greg Caves - 1.1
 
-  GTNHLib - 0.7.0
+  GTNHLib - 0.8.34
 
   Guide-API - 1.0.1-20
 
@@ -167,7 +167,7 @@
 
   Hex Text - 1.2
 
-  Hodgepodge - 2.5.89
+  Hodgepodge - 2.7.19
 
   Icarus - 1.0.6-hotfix
 
@@ -189,13 +189,13 @@
 
   LookingGlass - 0.2.0.01
 
-  LootGames - 2.2.4
+  LootGames - 2.2.7
 
   Lumi - 1.2.0
 
   Lunatrius Core - 1.1.2.21-universal
 
-  lwjgl3ify - 2.1.7
+  lwjgl3ify - 3.0.0-beta7
 
   Magia Naturalis - 0.5.0
 
@@ -267,9 +267,7 @@
 
   RemoveHUDbutNotHand - 2.0.1.0
 
-  Resource Loader - 1.3
-
-  Rift Flux - 85.0
+  Rift Flux - 210.0
 
   Roguelike Dungeons - 1.6.6-GTNH
 
@@ -287,9 +285,9 @@
 
   Squidless - 0.6.1
 
-  Starminer - 1.0
+  Starminer - 0.9.9
 
-  Storage Drawers - 2.2.0
+  Storage Drawers - 2.2.5-GTNH
 
   SuperTiC - 1.2.1
 
@@ -301,7 +299,7 @@
 
   Thaumcraft NEI Plugin - 1.6A
 
-  Thaumcraft 4 Tweaks - 1.5.34
+  Thaumcraft 4 Tweaks - 1.5.42
 
   Thaumic Boots - 1.4.4
 
@@ -323,7 +321,7 @@
 
   TiC Tooltips - 1.4.0-GTNH
 
-  Tinker's Construct - 1.14.4-GTNH
+  Tinker's Construct - 1.14.17-GTNH
 
   Translocators - 1.1.2.16
 
@@ -334,6 +332,8 @@
   TreeClimbing - V33a
 
   Twilight Forest - 2.7.13-GTNH
+
+  TXLoader 1.8.8
 
   Unimixins - 0.1.23
 
