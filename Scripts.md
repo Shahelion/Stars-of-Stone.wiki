@@ -26,11 +26,7 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 ### GeoChisel
 
--Adds Chisel groups to the GeoStrata stone types, Umberstone, Persegrit, and Ravaged Bricks, allowing them to be freely interchanged (within each type) without having to use a crafting table or furnace.
-
-### Rewritten Research
-
--Consolidates several Thaumcraft addon researches into the main tabs.
+-Adds Chisel groups to the GeoStrata stone types, Umberstone, Persegrit, and Ravaged Bricks, allowing them to be freely interchanged (within each type) without having to use a crafting table or furnace. Also creates Chisel groups for several custom blocks.
 
 ### Ruma Kemposhaki
 
@@ -38,7 +34,7 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 
 ### Scriptum Incarnae
 
--The primary script for the pack. Contains most of the important recipe changes, as well as all of the custom item stuff.
+-One of the two primary scripts for the pack. Contains most of the important recipe changes, as well as all of the custom item stuff.
 
 ### Smelting Shenanigans
 
@@ -47,3 +43,7 @@ _**A brief description of the various MineTweaker/ModTweaker scripts included in
 ### TiC Raw Ores Fix
 
 -Fixes Et Futurum raw ore items smelting in the Tinker's Construct Smeltery. Recipes were all over the place.
+
+### zRewritten Research
+
+-The other primary script for the pack. This one is responsible for everything to do with the Thaumonomicon. Everything from creating new research entries, to moving existing ones around, to deleting now-empty tabs. The lines in this script are order-sensitive.
