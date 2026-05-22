@@ -7,7 +7,7 @@ Build a portal frame out of Glowstone blocks, and place a water bucket inside to
 
 ## Forest
 
-Build a 2x2 hole of dirt or grass and fill it with water. Surround the pool with plants or grass, then toss in an Emerald.
+Build a hole of dirt or grass and fill it with water. Surround the pool with plants or grass, then toss in an Emerald. The hole can be any size and shape, doesn't even have to be rectangular.
 
 ## Dark
 
