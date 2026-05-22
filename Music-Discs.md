@@ -107,6 +107,7 @@ There are a LOT of new music discs added in this modpack, and some of them are h
 * Dance of the Decorous
 * Magnetic Circuit
 * Lava Chicken
+* Quest SFX x12
 
 ## Chest Loot
 * Northern Lights
