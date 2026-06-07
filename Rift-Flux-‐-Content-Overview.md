@@ -52,7 +52,7 @@ Allows having two rows of the inventory as hotbars to scroll through, either sta
 
 # Furniture
 
-
+Doorbells, curtains, blinds, and fences. Ding ding.
 
 # General
 
