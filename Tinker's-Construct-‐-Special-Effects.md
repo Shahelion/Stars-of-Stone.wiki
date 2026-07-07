@@ -6,6 +6,8 @@ And yes, they can be combined. If a future update gives the ability to specify t
 
 Additionally, certain materials have better stats when refined through a smeltery, instead of crafting parts by hand. These include Manasteel, Terrasteel, and Elementium, for now.
 
+Effects that have a chance to deal extra damage do so via the Instant Damage/Harming effect.
+
 
 
 ### Amethyst: Shattering Slash
