@@ -15,7 +15,7 @@ Effects that have a chance to deal extra damage do so via the Instant Damage/Har
 
 
 ### Bedrock: Weight of the World
-Inflicts Slowness II for 5 seconds.
+Inflicts Slowness IV for 5 seconds.
 
 
 ### Bone: Splintering Slash
