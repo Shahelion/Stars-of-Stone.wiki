@@ -15,7 +15,7 @@ Effects that have a chance to deal extra damage do so via the Instant Damage/Har
 
 
 ### Bedrock: Weight of the World
-Inflicts Slowness IV for 5 seconds.
+Inflicts Slowness III for 5 seconds.
 
 
 ### Bone: Splintering Slash
@@ -46,7 +46,7 @@ Target has an increased chance to burst into flames, especially in hot biomes.
 
 
 ### Knightmetal: Knightly Charge
-Hits grant 2 seconds of Resistance II to the player.
+Hits grant 2 seconds of Resistance III to the player.
 
 
 ### Manasteel: Magic Siphon
